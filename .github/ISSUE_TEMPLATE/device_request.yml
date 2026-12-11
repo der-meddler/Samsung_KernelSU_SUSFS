@@ -45,14 +45,14 @@ body:
     validations:
       required: true
 
-  - type: textarea
-    id: source
+  - type: input
+    id: build
     attributes:
-      label: Kernel Source
-      description: Link to the device's kernel source, if available.
-      placeholder: "https://github.com/... or opensource.samsung.com"
+      label: Build Number
+      description: the build number you're on right now
+      placeholder: "Sample Build Number: S928BXXS6DZG1"
     validations:
-      required: false
+      required: true
 
   - type: textarea
     id: additional
